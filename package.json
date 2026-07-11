@@ -1,0 +1,16 @@
+{
+  "name": "brainark-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for the BrainArk RWA platform on BrainArk Blockchain",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network brainark"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts-upgradeable": "^5.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "license": "MIT"
+}
